@@ -8,6 +8,8 @@ authors:
     email: "F_Memarzanjany@outlook.com"
 repository-code: "https://github.com/Thraetaona/rudolph-1976-lean"
 version: "0.1.0"
+doi: "10.5281/zenodo.25730769"
+date-released: "2026-12-28"
 license: Apache-2.0
 abstract: >-
   A Lean 4.34.1 formalization proving Rudolph's Conjecture (1976): nontrivial

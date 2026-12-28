@@ -1,5 +1,7 @@
 # Rudolph's Conjecture (1976) in Lean 4
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25730769.svg)](https://doi.org/10.5281/zenodo.25730769)
+
 This is my machine-checked proof (Lean 4.34.1) of **Rudolph's Conjecture (1976)**, which states that nontrivial algebraic knots, i.e., links of isolated irreducible complex plane curve singularities, are linearly independent over `ℤ` in the smooth knot concordance group ([Rudolph 1976](https://doi.org/10.1017/S0305004100052233); [Conway, Kim, and Politarczyk 2023, Conjecture 1](https://msp.org/agt/2023/23-2/agt-v23-n2-p04-p.pdf#page=3)).
 
 **I also claim a corollary (Slice–Ribbon for algebraic knot combinations) that follows:** Every smoothly slice signed connected sum of algebraic knots is ribbon. Since every net multiplicity vanishes, the sum decomposes up to smooth isotopy into canceling pairs of knots with their concordance inverses (plus unknots), each of which bounds a classical ribbon disk in `B⁴`.
